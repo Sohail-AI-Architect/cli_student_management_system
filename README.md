@@ -1,67 +1,37 @@
-# CLI Student Management System
+# Student management CLI
 
-A simple Command Line Interface (CLI) based **Student Management System** built with TypeScript.  
-This project allows you to manage student records efficiently from the terminal by adding, updating, deleting, and viewing student details.
+Explore student enrollment and tuition tracking with sample records.
 
----
+[![CI](https://github.com/Sohail-AI-Architect/cli_student_management_system/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/cli_student_management_system/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-166534)
 
-## Features
-- ➕ Add new students  
-- ✏️ Update existing student information  
-- 🗑️ Delete a student record  
-- 📋 View all student records  
-- 🎯 Simple and interactive CLI using **Inquirer**
+[Check runs](https://github.com/Sohail-AI-Architect/cli_student_management_system/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/cli_student_management_system/issues)
 
----
+## How it works
 
-## Installation
+An interactive menu routes registration and account operations to in-memory student objects.
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/your-username/cli_student_management_system.git
+## Run locally
 
-Navigate into the project folder:
+Use Node.js 24 and npm.
 
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/cli_student_management_system.git
 cd cli_student_management_system
+npm ci --ignore-scripts
+node index.js
+~~~
 
+Use fictional names and test one enrollment in a single session.
 
-Install dependencies:
+No environment keys are required for this example.
 
-npm install inquirer
-npm install --save-dev typescript ts-node @types/node @types/inquirer
+## Verify changes
 
+~~~sh
+npm ci --ignore-scripts
+node --check index.js
+~~~
 
-Compile TypeScript (optional):
+## Attribution
 
-npx tsc
-
-Usage
-
-Run the program directly with ts-node:
-
-npx ts-node index.ts
-
-
-If you compiled it first, then run:
-
-node dist/index.js
-
-Example
-? What would you like to do?
-  ➤ Add Student
-  ➤ Update Student
-  ➤ Delete Student
-  ➤ View Students
-  ➤ Exit
-
-Technologies Used
-
-TypeScript
-
-Node.js
-
-Inquirer (for interactive CLI)
-
-License
-
-This project is licensed under the MIT License.
+The package credits Syeda Shanzay as the author.
